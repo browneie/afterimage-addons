@@ -1,0 +1,12 @@
+{
+  "id": "obs",
+  "name": "OBS game capture",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "Records a game directly, also in exclusive fullscreen. Uses OBS Studio.",
+  "place": "settings",
+  "feature": "obs",
+  "systems": [
+    "windows"
+  ]
+}

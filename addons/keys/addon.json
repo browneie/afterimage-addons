@@ -1,0 +1,9 @@
+{
+  "id": "keys",
+  "name": "Keys and clicks",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "Records the keys and clicks you pick, so Trim can draw them on a clip.",
+  "place": "settings",
+  "feature": "keys"
+}

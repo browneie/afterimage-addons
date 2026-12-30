@@ -1,0 +1,13 @@
+{
+  "id": "convert",
+  "name": "Clip converter",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "Adds H.264, HEVC and, on Windows, AV1 to Save as in Trim.",
+  "place": "trim",
+  "formats": [
+    "h264",
+    "hevc",
+    "av1"
+  ]
+}

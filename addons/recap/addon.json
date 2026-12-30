@@ -1,0 +1,9 @@
+{
+  "id": "recap",
+  "name": "Session recap",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "When a game closes, offers its new clips to keep or delete.",
+  "place": "settings",
+  "feature": "recap"
+}

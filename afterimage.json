@@ -1,0 +1,192 @@
+{
+  "blur": {
+    "version": "2.45",
+    "mac": [
+      {
+        "url": "https://github.com/f0e/blur/releases/download/v2.45/blur-macOS-Release-arm64.dmg",
+        "sha256": "0efd73a2308d4c61e86dc9cc68c0185552ad994b73202d296587c06e6bc3076f",
+        "size": 142373901
+      },
+      {
+        "url": "https://github.com/f0e/blur/releases/download/v2.45/blur-cli-macOS-Release-arm64.tar.gz",
+        "sha256": "ebfd4987fd4d0c0e5596d0a956650b5568bc55a16aae2949695416709508d458",
+        "size": 1074675
+      }
+    ],
+    "windows": [
+      {
+        "url": "https://github.com/f0e/blur/releases/download/v2.45/blur-Windows-Installer-x64.exe",
+        "sha256": "fe9c30fefae035c4edb1ef22fea2792e0cf69cccdf952f864f5305a61f40892b",
+        "size": 180252910
+      }
+    ]
+  },
+  "addons": [
+    {
+      "id": "convert",
+      "name": "Clip converter",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "Adds H.264, HEVC and, on Windows, AV1 to Save as in Trim.",
+      "place": "trim",
+      "formats": [
+        "h264",
+        "hevc",
+        "av1"
+      ],
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/convert-1.0.0-mac.zip",
+        "sha256": "830b543d154c543e282a5bb3f670c4bdf5dc8804aabce3b47a0b4326416bb656",
+        "size": 287
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/convert-1.0.0-windows.zip",
+        "sha256": "830b543d154c543e282a5bb3f670c4bdf5dc8804aabce3b47a0b4326416bb656",
+        "size": 287
+      }
+    },
+    {
+      "id": "gif",
+      "name": "Save as GIF",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "Adds GIF to Save as in Trim, for up to 20 seconds.",
+      "place": "trim",
+      "button": "GIF",
+      "icon": "picture",
+      "input": "frames",
+      "extension": "gif",
+      "width": 480,
+      "fps": 14.2857,
+      "maxSeconds": 20,
+      "copy": true,
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/gif-1.0.0-mac.zip",
+        "sha256": "d6ef740838c86ec02f2e0ee2c8854ecbf035fc7568c03798bd2d1fddb4b1f024",
+        "size": 29468
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/gif-1.0.0-windows.zip",
+        "sha256": "8f616661e0b8d975ef45e4cb3b3555385a9448cc63ca73d4c6031aacb11e9f97",
+        "size": 7069
+      }
+    },
+    {
+      "id": "keys",
+      "name": "Keys and clicks",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "Records the keys and clicks you pick, so Trim can draw them on a clip.",
+      "place": "settings",
+      "feature": "keys",
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/keys-1.0.0-mac.zip",
+        "sha256": "844d6d2abd25893e5baef9c52fa67c3aaa9f052428b8e645eca35070ecc5d15d",
+        "size": 268
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/keys-1.0.0-windows.zip",
+        "sha256": "844d6d2abd25893e5baef9c52fa67c3aaa9f052428b8e645eca35070ecc5d15d",
+        "size": 268
+      }
+    },
+    {
+      "id": "mp3",
+      "name": "Save as MP3",
+      "version": "1.1.0",
+      "author": "browneie",
+      "description": "Adds MP3 to Save as in Trim.",
+      "place": "trim",
+      "button": "MP3",
+      "icon": "music",
+      "input": "sound",
+      "extension": "mp3",
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/mp3-1.1.0-mac.zip",
+        "sha256": "db4686ced8c4fa2ab0bcebb5f7a02ca5b1f56d4d349fa5ac3756d0428b70dd27",
+        "size": 88927
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/mp3-1.1.0-windows.zip",
+        "sha256": "d8a10599a6441c3b7146f258141cc5212e30fcec21ca77a519cc7e1c38e3d82a",
+        "size": 18447
+      }
+    },
+    {
+      "id": "obs",
+      "name": "OBS game capture",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "Records a game directly, also in exclusive fullscreen. Uses OBS Studio.",
+      "place": "settings",
+      "feature": "obs",
+      "systems": [
+        "windows"
+      ],
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/obs-1.0.0-windows.zip",
+        "sha256": "979a96b8c613235f8c1d8e7cc0e20aed047582ac709a52cd09277ec77e1b6aa8",
+        "size": 294
+      }
+    },
+    {
+      "id": "phone",
+      "name": "Phone access",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "Watch and download clips on a phone on the same Wi-Fi.",
+      "place": "settings",
+      "feature": "phone",
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/phone-1.0.0-mac.zip",
+        "sha256": "48bc0a1471b4f884c0c9ab3a564e3bfe0e71cac5bbf8f5858a31d1e23a417785",
+        "size": 259
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/phone-1.0.0-windows.zip",
+        "sha256": "48bc0a1471b4f884c0c9ab3a564e3bfe0e71cac5bbf8f5858a31d1e23a417785",
+        "size": 259
+      }
+    },
+    {
+      "id": "recap",
+      "name": "Session recap",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "When a game closes, offers its new clips to keep or delete.",
+      "place": "settings",
+      "feature": "recap",
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/recap-1.0.0-mac.zip",
+        "sha256": "f7b8ef00416044567282e25d1a2307b3c59b0db71ba33cf7c575ebeb04e7e5ce",
+        "size": 260
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/recap-1.0.0-windows.zip",
+        "sha256": "f7b8ef00416044567282e25d1a2307b3c59b0db71ba33cf7c575ebeb04e7e5ce",
+        "size": 260
+      }
+    },
+    {
+      "id": "upscale",
+      "name": "4K upscaler",
+      "version": "1.0.0",
+      "author": "browneie",
+      "description": "Adds 4K to Save as in Trim: enlarges a clip with sharp pixels, so it looks better on YouTube.",
+      "place": "trim",
+      "formats": [
+        "uhd"
+      ],
+      "mac": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/upscale-1.0.0-mac.zip",
+        "sha256": "d37384822360788e3d42d2cfb0ec37a3faabc30a68b7ef3c4a7aad82d49a663e",
+        "size": 295
+      },
+      "windows": {
+        "url": "https://raw.githubusercontent.com/browneie/afterimage-addons/main/downloads/upscale-1.0.0-windows.zip",
+        "sha256": "d37384822360788e3d42d2cfb0ec37a3faabc30a68b7ef3c4a7aad82d49a663e",
+        "size": 295
+      }
+    }
+  ]
+}

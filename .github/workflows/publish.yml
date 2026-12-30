@@ -1,0 +1,47 @@
+# After a merge: builds the add-ons with a new version, puts them in downloads/ and adds them to afterimage.json.
+name: publish
+on:
+  push:
+    branches: [main]
+    paths: ["addons/**", "build.py", ".github/workflows/publish.yml"]
+concurrency: publish
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { system: mac, on: macos-latest }
+          - { system: windows, on: windows-latest }
+    runs-on: ${{ matrix.on }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        if: matrix.system == 'windows'
+        with: { dotnet-version: 10.0.x }
+      - run: python3 build.py check
+      - run: python3 build.py ${{ matrix.system }} new
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: "${{ matrix.system }}", path: "build/*.zip", if-no-files-found: ignore }
+  # Apart from the building, so an add-on's code never runs where the repository can be changed.
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { path: build, merge-multiple: true }
+      - run: |
+          mkdir -p build
+          python3 build.py list
+          git add downloads afterimage.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "list new add-on versions"
+          git push

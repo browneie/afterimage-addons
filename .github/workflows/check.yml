@@ -1,0 +1,21 @@
+# Runs code from pull requests, so it can only read this repository and has no secrets. Never use pull_request_target here.
+name: check
+on: pull_request
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { system: mac, on: macos-latest }
+          - { system: windows, on: windows-latest }
+    runs-on: ${{ matrix.on }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        if: matrix.system == 'windows'
+        with: { dotnet-version: 10.0.x }
+      - run: python3 build.py check
+      - run: python3 build.py ${{ matrix.system }}

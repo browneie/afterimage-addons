@@ -1,0 +1,16 @@
+{
+  "id": "gif",
+  "name": "Save as GIF",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "Adds GIF to Save as in Trim, for up to 20 seconds.",
+  "place": "trim",
+  "button": "GIF",
+  "icon": "picture",
+  "input": "frames",
+  "extension": "gif",
+  "width": 480,
+  "fps": 14.2857,
+  "maxSeconds": 20,
+  "copy": true
+}

@@ -1,0 +1,9 @@
+{
+  "id": "phone",
+  "name": "Phone access",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "Watch and download clips on a phone on the same Wi-Fi.",
+  "place": "settings",
+  "feature": "phone"
+}

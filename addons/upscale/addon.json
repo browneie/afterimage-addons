@@ -1,0 +1,11 @@
+{
+  "id": "upscale",
+  "name": "4K upscaler",
+  "version": "1.0.0",
+  "author": "browneie",
+  "description": "Adds 4K to Save as in Trim: enlarges a clip with sharp pixels, so it looks better on YouTube.",
+  "place": "trim",
+  "formats": [
+    "uhd"
+  ]
+}

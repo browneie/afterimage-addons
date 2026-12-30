@@ -1,0 +1,12 @@
+{
+  "id": "mp3",
+  "name": "Save as MP3",
+  "version": "1.1.0",
+  "author": "browneie",
+  "description": "Adds MP3 to Save as in Trim.",
+  "place": "trim",
+  "button": "MP3",
+  "icon": "music",
+  "input": "sound",
+  "extension": "mp3"
+}
